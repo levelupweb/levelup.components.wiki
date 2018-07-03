@@ -1,16 +1,5 @@
 # Project's styleguide
 
-## Project's structure
-
-* `app/collections` - Collections reducer. Here is all data that will be used by application. 
-* `app/consts` - All constants. Types consts, common consts etc..
-* `app/models` - Functions sorted by entry type for async http requests
-* `app/pages` - NextJS pages
-* `app/shapes` - All propTypes shapes for every entry type
-* `app/static` - Static files. Semantic UI Css, utils, global styles
-* `app/utils` - Global-used utilities
-* `app/variables` - All less variables and mixins
-
 ## Data structures
 
 * Don't use `Set`, `Map`, `WeakMap`, `WeakSet` objects
